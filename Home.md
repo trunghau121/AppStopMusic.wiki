@@ -1,4 +1,5 @@
 Welcome to the AppStopMusic wiki!
 ![Start app :](http://i.imgur.com/Tf8RI1C.jpg)
-![Setting off timer stop music:](http://imgur.com/TLVzQp3)(http://imgur.com/ZwbY9ev)
-![Notification app :](http://imgur.com/LYyyV1J)
+![Setting off timer stop music:](http://i.imgur.com/TLVzQp3.jpg)
+![](http://i.imgur.com/ZwbY9ev.jpg)
+![Notification app :](http://i.imgur.com/LYyyV1J.jpg)
